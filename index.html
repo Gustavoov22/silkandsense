@@ -162,12 +162,43 @@
       font-size: 1.32rem;
       line-height: 1.22;
     }
-    .price {
+    .note {
       margin: 12px 0 18px;
-      font-size: 1.05rem;
-      font-weight: 600;
-      letter-spacing: .04em;
+      color: var(--muted);
+      font-size: .95rem;
     }
+    .disclosure {
+      margin: 14px auto 0;
+      max-width: 520px;
+      color: var(--muted);
+      font-size: .85rem;
+    }
+    nav.site-nav {
+      display: flex;
+      justify-content: center;
+      gap: 26px;
+      padding-bottom: clamp(18px, 3vw, 28px);
+      font-size: .82rem;
+      font-weight: 500;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+    nav.site-nav a { text-decoration: none; }
+    nav.site-nav a:hover { text-decoration: underline; }
+    .info {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: clamp(28px, 5vw, 44px) 0 8px;
+      text-align: center;
+    }
+    .info h2 {
+      margin: 0 0 14px;
+      font-family: "Cormorant Garamond", serif;
+      font-weight: 600;
+      font-size: 2rem;
+    }
+    .info p { margin: 0 0 14px; color: var(--muted); }
+    .info a { color: var(--ink); }
     .btn {
       margin-top: auto;
       display: inline-flex;
@@ -226,7 +257,14 @@
       <div class="rule" aria-hidden="true"></div>
       <h1>Shop My Fashion Finds</h1>
       <p class="intro">The dresses, coats, and jumpsuits from my posts, all in one place. Newest finds first.</p>
+      <p class="disclosure">Disclosure: As an Amazon Associate I earn from qualifying purchases. Links on this page go to Amazon, and prices there can change, so check the current price on Amazon.</p>
     </header>
+
+    <nav class="site-nav" aria-label="Site">
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
 
     <div class="tools">
       <label for="find-search">Search the finds</label>
@@ -242,7 +280,7 @@
         <div class="card-body">
           <span class="kind">Coat</span>
           <h2>Calvin Klein Women&#x27;s Classic Wool Blend Coat</h2>
-          <p class="price">$173.31</p>
+          <p class="note">A layering piece for cooler days. Check the size chart and fabric details on Amazon before ordering, since fit varies by style.</p>
           <a class="btn" href="https://www.amazon.com/dp/B07CCNQQHD?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -254,7 +292,7 @@
         <div class="card-body">
           <span class="kind">Cardigan</span>
           <h2>SAOL Irish Cardigan Sweater for Women with Side Pockets and Oversized Collar, Soft Merino Blend</h2>
-          <p class="price">$105.90</p>
+          <p class="note">A soft layer to throw over dresses and tops. Check the sizing and care instructions on Amazon before ordering.</p>
           <a class="btn" href="https://www.amazon.com/dp/B07R6ZSMZN?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -266,7 +304,7 @@
         <div class="card-body">
           <span class="kind">Dress</span>
           <h2>Maggy London Women&#x27;s Dresses Floral Embroidered Halter Neck Midi Dress with Back V Neck</h2>
-          <p class="price">$124.60</p>
+          <p class="note">Picked for an easy, put-together look. Check the size chart, length, and fabric on Amazon to make sure it suits your plans.</p>
           <a class="btn" href="https://www.amazon.com/dp/B09X45BBXP?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -278,7 +316,7 @@
         <div class="card-body">
           <span class="kind">Coat</span>
           <h2>Aran Crafts Irish Women&#x27;s Cable Knit Hooded Wool Coat (HD4025)</h2>
-          <p class="price">$149.95</p>
+          <p class="note">A layering piece for cooler days. Check the size chart and fabric details on Amazon before ordering, since fit varies by style.</p>
           <a class="btn" href="https://www.amazon.com/dp/B07CSVS7LS?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -290,7 +328,7 @@
         <div class="card-body">
           <span class="kind">Pant Set</span>
           <h2>R&amp;M Richards Women&#x27;s Beaded Neck 2 Piece Pant Set</h2>
-          <p class="price">$109.00</p>
+          <p class="note">A matching set for an easy, coordinated outfit. Check the sizing for both pieces and the fabric details on Amazon before ordering.</p>
           <a class="btn" href="https://www.amazon.com/dp/B0C1YCPK8W?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -302,7 +340,7 @@
         <div class="card-body">
           <span class="kind">Dress</span>
           <h2>Adrianna Papell Knit Crepe Tie Waist Sheath Dress</h2>
-          <p class="price">$102.91</p>
+          <p class="note">Picked for an easy, put-together look. Check the size chart, length, and fabric on Amazon to make sure it suits your plans.</p>
           <a class="btn" href="https://www.amazon.com/dp/B07MQ5XS7W?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -314,7 +352,7 @@
         <div class="card-body">
           <span class="kind">Coat</span>
           <h2>Cole Haan Women&#x27;s Belted Coat Wool With Cuff Details</h2>
-          <p class="price">$138.61</p>
+          <p class="note">A layering piece for cooler days. Check the size chart and fabric details on Amazon before ordering, since fit varies by style.</p>
           <a class="btn" href="https://www.amazon.com/dp/B0BWSSD732?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -326,7 +364,7 @@
         <div class="card-body">
           <span class="kind">Dress</span>
           <h2>DKNY Women&#x27;s Sleeveless Surplice Tie Fit &amp; Flare Midi Dress</h2>
-          <p class="price">$104.53</p>
+          <p class="note">Picked for an easy, put-together look. Check the size chart, length, and fabric on Amazon to make sure it suits your plans.</p>
           <a class="btn" href="https://www.amazon.com/dp/B0F7N4SBT1?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -338,7 +376,7 @@
         <div class="card-body">
           <span class="kind">Coat</span>
           <h2>London Fog Women&#x27;s Double Breasted Peacoat with Scarf</h2>
-          <p class="price">$116.18</p>
+          <p class="note">A layering piece for cooler days. Check the size chart and fabric details on Amazon before ordering, since fit varies by style.</p>
           <a class="btn" href="https://www.amazon.com/dp/B01KCPLPYM?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -350,7 +388,7 @@
         <div class="card-body">
           <span class="kind">Dress</span>
           <h2>Adrianna Papell Women&#x27;s Knit Crepe Tiered Sleeve Dress</h2>
-          <p class="price">$149.00</p>
+          <p class="note">Picked for an easy, put-together look. Check the size chart, length, and fabric on Amazon to make sure it suits your plans.</p>
           <a class="btn" href="https://www.amazon.com/dp/B0DWC5Y4J6?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -362,7 +400,7 @@
         <div class="card-body">
           <span class="kind">Pant Set</span>
           <h2>R&amp;M Richards Women&#x27;s Sequin Lace Poncho Pant Set Mother of the Bride</h2>
-          <p class="price">$119.00</p>
+          <p class="note">A matching set for an easy, coordinated outfit. Check the sizing for both pieces and the fabric details on Amazon before ordering.</p>
           <a class="btn" href="https://www.amazon.com/dp/B06Y4459KW?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -374,7 +412,7 @@
         <div class="card-body">
           <span class="kind">Coat</span>
           <h2>London Fog Women&#x27;s Double Lapel Thigh Length Button Front Wool Coat With Belt</h2>
-          <p class="price">$139.99</p>
+          <p class="note">A layering piece for cooler days. Check the size chart and fabric details on Amazon before ordering, since fit varies by style.</p>
           <a class="btn" href="https://www.amazon.com/dp/B07CZZRXM8?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -386,7 +424,7 @@
         <div class="card-body">
           <span class="kind">Coat</span>
           <h2>Aran Crafts Women&#x27;s Irish Soft Cable Knitted Side Zip Coat (100% Merino Wool)</h2>
-          <p class="price">$179.95</p>
+          <p class="note">A layering piece for cooler days. Check the size chart and fabric details on Amazon before ordering, since fit varies by style.</p>
           <a class="btn" href="https://www.amazon.com/dp/B08LKPVQXN?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -398,7 +436,7 @@
         <div class="card-body">
           <span class="kind">Jumpsuit</span>
           <h2>Adrianna Papell Women&#x27;s Knit Crepe Tie Jumpsuit</h2>
-          <p class="price">$179.00</p>
+          <p class="note">A one-piece outfit that can dress up or down. Check the inseam, sizing, and fabric on Amazon before ordering.</p>
           <a class="btn" href="https://www.amazon.com/dp/B0B12TB7QQ?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -410,7 +448,7 @@
         <div class="card-body">
           <span class="kind">Coat</span>
           <h2>Calvin Klein Women&#x27;s Classic Wool Blend Coat</h2>
-          <p class="price">$100.63</p>
+          <p class="note">A layering piece for cooler days. Check the size chart and fabric details on Amazon before ordering, since fit varies by style.</p>
           <a class="btn" href="https://www.amazon.com/dp/B07BNJB3VC?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -422,7 +460,7 @@
         <div class="card-body">
           <span class="kind">Dress</span>
           <h2>Alex Evenings Women&#x27;s 3/4 Sleeve Stretch Lace Bodice Mock One Piece Gown</h2>
-          <p class="price">$199.00</p>
+          <p class="note">Picked for an easy, put-together look. Check the size chart, length, and fabric on Amazon to make sure it suits your plans.</p>
           <a class="btn" href="https://www.amazon.com/dp/B07LB8HVZD?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -434,7 +472,7 @@
         <div class="card-body">
           <span class="kind">Dress</span>
           <h2>Adrianna Papell Women&#x27;s Foil Leaf Draped Gown</h2>
-          <p class="price">$174.99</p>
+          <p class="note">Picked for an easy, put-together look. Check the size chart, length, and fabric on Amazon to make sure it suits your plans.</p>
           <a class="btn" href="https://www.amazon.com/dp/B0D9924YYL?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -446,7 +484,7 @@
         <div class="card-body">
           <span class="kind">Dress</span>
           <h2>Adrianna Papell Women&#x27;s One Shoulder Jacquard Mermaid Gown</h2>
-          <p class="price">$186.75</p>
+          <p class="note">Picked for an easy, put-together look. Check the size chart, length, and fabric on Amazon to make sure it suits your plans.</p>
           <a class="btn" href="https://www.amazon.com/dp/B0D952GGXN?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -458,7 +496,7 @@
         <div class="card-body">
           <span class="kind">Coat</span>
           <h2>BGSD Women Mariel Wool Blend Hooded Long Walking Coat (Also available in Plus Size and Petite)</h2>
-          <p class="price">$248.00</p>
+          <p class="note">A layering piece for cooler days. Check the size chart and fabric details on Amazon before ordering, since fit varies by style.</p>
           <a class="btn" href="https://www.amazon.com/dp/B077PWJN47?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -470,7 +508,7 @@
         <div class="card-body">
           <span class="kind">Coat</span>
           <h2>Vince Camuto Women&#x27;s Mixed Fabric Wool Coat</h2>
-          <p class="price">$220.00</p>
+          <p class="note">A layering piece for cooler days. Check the size chart and fabric details on Amazon before ordering, since fit varies by style.</p>
           <a class="btn" href="https://www.amazon.com/dp/B0BH4FTSQZ?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -482,7 +520,7 @@
         <div class="card-body">
           <span class="kind">Coat</span>
           <h2>Orolay Women&#x27;s Single Breasted Trench Coat Mid Long Classic Lapel</h2>
-          <p class="price">$109.24</p>
+          <p class="note">A layering piece for cooler days. Check the size chart and fabric details on Amazon before ordering, since fit varies by style.</p>
           <a class="btn" href="https://www.amazon.com/dp/B08VJ7W6VQ?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -494,7 +532,7 @@
         <div class="card-body">
           <span class="kind">Dress</span>
           <h2>Alex Evenings Women&#x27;s Wedding Guest Dress with V Neck Stretch Sequin Bodice and Empire Waist Petite and Regular Sizes</h2>
-          <p class="price">$199.00</p>
+          <p class="note">Picked for an easy, put-together look. Check the size chart, length, and fabric on Amazon to make sure it suits your plans.</p>
           <a class="btn" href="https://www.amazon.com/dp/B0F8QLSZ36?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -506,7 +544,7 @@
         <div class="card-body">
           <span class="kind">Pant Set</span>
           <h2>R&amp;M Richards Women&#x27;s Elegant Rib Knit Twinset Pant Suit 2 Piece Dressy Jacket and Straight Leg Trousers Pant Set</h2>
-          <p class="price">$104.86</p>
+          <p class="note">A matching set for an easy, coordinated outfit. Check the sizing for both pieces and the fabric details on Amazon before ordering.</p>
           <a class="btn" href="https://www.amazon.com/dp/B073WM5M3Q?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -518,7 +556,7 @@
         <div class="card-body">
           <span class="kind">Dress</span>
           <h2>Betsy and Adam Women&#x27;s Floor Length Long Sleeve Front Knotted Gown Petite</h2>
-          <p class="price">$209.00</p>
+          <p class="note">Picked for an easy, put-together look. Check the size chart, length, and fabric on Amazon to make sure it suits your plans.</p>
           <a class="btn" href="https://www.amazon.com/dp/B0C69WY3D1?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -530,7 +568,7 @@
         <div class="card-body">
           <span class="kind">Dress</span>
           <h2>Alex Evenings Women&#x27;s Long Sleeveless Mother of the Bride Dress W/Cascade Ruffle &amp; Front Slit (Petite and Regular Sizes)</h2>
-          <p class="price">$239.00</p>
+          <p class="note">Picked for an easy, put-together look. Check the size chart, length, and fabric on Amazon to make sure it suits your plans.</p>
           <a class="btn" href="https://www.amazon.com/dp/B0B9HW6QWW?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -542,7 +580,7 @@
         <div class="card-body">
           <span class="kind">Pant Set</span>
           <h2>R&amp;M Richards Women&#x27;s Beaded Neck 2 Piece Pant Set</h2>
-          <p class="price">$109.00</p>
+          <p class="note">A matching set for an easy, coordinated outfit. Check the sizing for both pieces and the fabric details on Amazon before ordering.</p>
           <a class="btn" href="https://www.amazon.com/dp/B076981MNT?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -554,7 +592,7 @@
         <div class="card-body">
           <span class="kind">Coat</span>
           <h2>Tahari Women&#x27;s Elliot Slim Fit Wool Blend Wrap Coat</h2>
-          <p class="price">$194.66</p>
+          <p class="note">A layering piece for cooler days. Check the size chart and fabric details on Amazon before ordering, since fit varies by style.</p>
           <a class="btn" href="https://www.amazon.com/dp/B0FCVLNFDP?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -566,7 +604,7 @@
         <div class="card-body">
           <span class="kind">Dress</span>
           <h2>Alex Evenings Women&#x27;s Tea Length Embroidered Bodice Mock Mother of the Bride Gown, Wedding Guest Dress, (Petite and Regular Sizes)</h2>
-          <p class="price">$170.15</p>
+          <p class="note">Picked for an easy, put-together look. Check the size chart, length, and fabric on Amazon to make sure it suits your plans.</p>
           <a class="btn" href="https://www.amazon.com/dp/B08TBMW31Y?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -578,7 +616,7 @@
         <div class="card-body">
           <span class="kind">Jacket</span>
           <h2>Orolay Women&#x27;s Thickened Long Down Jacket Winter Down Coat Hooded Puffer Jacket with Side Zipper</h2>
-          <p class="price">$142.99</p>
+          <p class="note">A layering piece for cooler days. Check the size chart and fabric details on Amazon before ordering, since fit varies by style.</p>
           <a class="btn" href="https://www.amazon.com/dp/B08LV5VD86?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -590,7 +628,7 @@
         <div class="card-body">
           <span class="kind">Dress</span>
           <h2>Adrianna Papell Women&#x27;s Scoop Back Long Dress</h2>
-          <p class="price">$140.97</p>
+          <p class="note">Picked for an easy, put-together look. Check the size chart, length, and fabric on Amazon to make sure it suits your plans.</p>
           <a class="btn" href="https://www.amazon.com/dp/B00NWCBZLG?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -602,7 +640,7 @@
         <div class="card-body">
           <span class="kind">Dress</span>
           <h2>Adrianna Papell Women&#x27;s Beaded Blouson Long Dress</h2>
-          <p class="price">$207.44</p>
+          <p class="note">Picked for an easy, put-together look. Check the size chart, length, and fabric on Amazon to make sure it suits your plans.</p>
           <a class="btn" href="https://www.amazon.com/dp/B0D6HJJS9D?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -614,7 +652,7 @@
         <div class="card-body">
           <span class="kind">Coat</span>
           <h2>Cole Haan Women&#x27;s Belted Wool Coat</h2>
-          <p class="price">$277.19</p>
+          <p class="note">A layering piece for cooler days. Check the size chart and fabric details on Amazon before ordering, since fit varies by style.</p>
           <a class="btn" href="https://www.amazon.com/dp/B0D7DJJB27?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -626,7 +664,7 @@
         <div class="card-body">
           <span class="kind">Coat</span>
           <h2>Cole Haan Women&#x27;s Stand Collar Wool Maxi Coat With Belt</h2>
-          <p class="price">$267.64</p>
+          <p class="note">A layering piece for cooler days. Check the size chart and fabric details on Amazon before ordering, since fit varies by style.</p>
           <a class="btn" href="https://www.amazon.com/dp/B0H6KK2RMG?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -638,7 +676,7 @@
         <div class="card-body">
           <span class="kind">Coat</span>
           <h2>Cole Haan Women&#x27;s Signature Slick Wool Blend Trench Coat</h2>
-          <p class="price">$213.00</p>
+          <p class="note">A layering piece for cooler days. Check the size chart and fabric details on Amazon before ordering, since fit varies by style.</p>
           <a class="btn" href="https://www.amazon.com/dp/B0BWSS82DS?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -650,7 +688,7 @@
         <div class="card-body">
           <span class="kind">Coat</span>
           <h2>Cole Haan Women&#x27;s Belted Wool Coat</h2>
-          <p class="price">$203.56</p>
+          <p class="note">A layering piece for cooler days. Check the size chart and fabric details on Amazon before ordering, since fit varies by style.</p>
           <a class="btn" href="https://www.amazon.com/dp/B08H89BMGS?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -662,7 +700,7 @@
         <div class="card-body">
           <span class="kind">Dress</span>
           <h2>Alex Evenings Petite Long Glitter Mesh Cold Shoulder Dress</h2>
-          <p class="price">$138.33</p>
+          <p class="note">Picked for an easy, put-together look. Check the size chart, length, and fabric on Amazon to make sure it suits your plans.</p>
           <a class="btn" href="https://www.amazon.com/dp/B07DQXTQ32?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -674,7 +712,7 @@
         <div class="card-body">
           <span class="kind">Coat</span>
           <h2>London Fog Women&#x27;s Single Breasted Wool Coat With Scarf</h2>
-          <p class="price">$100.00</p>
+          <p class="note">A layering piece for cooler days. Check the size chart and fabric details on Amazon before ordering, since fit varies by style.</p>
           <a class="btn" href="https://www.amazon.com/dp/B0864P6T5K?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -686,7 +724,7 @@
         <div class="card-body">
           <span class="kind">Dress</span>
           <h2>Adrianna Papell Women&#x27;s Beaded Midi Dress</h2>
-          <p class="price">$129.55</p>
+          <p class="note">Picked for an easy, put-together look. Check the size chart, length, and fabric on Amazon to make sure it suits your plans.</p>
           <a class="btn" href="https://www.amazon.com/dp/B0B6WP4Q55?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -698,7 +736,7 @@
         <div class="card-body">
           <span class="kind">Dress</span>
           <h2>Adrianna Papell One Shoulder Jacquard Gown</h2>
-          <p class="price">$249.00</p>
+          <p class="note">Picked for an easy, put-together look. Check the size chart, length, and fabric on Amazon to make sure it suits your plans.</p>
           <a class="btn" href="https://www.amazon.com/dp/B0CJV28Z8L?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -710,7 +748,7 @@
         <div class="card-body">
           <span class="kind">Dress</span>
           <h2>Adrianna Papell Women&#x27;s Beaded Halter Long Dress</h2>
-          <p class="price">$120.00</p>
+          <p class="note">Picked for an easy, put-together look. Check the size chart, length, and fabric on Amazon to make sure it suits your plans.</p>
           <a class="btn" href="https://www.amazon.com/dp/B0797Q553M?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -722,7 +760,7 @@
         <div class="card-body">
           <span class="kind">Coat</span>
           <h2>Cole Haan Women&#x27;s Belted Coat Wool With Cuff Details</h2>
-          <p class="price">$132.03</p>
+          <p class="note">A layering piece for cooler days. Check the size chart and fabric details on Amazon before ordering, since fit varies by style.</p>
           <a class="btn" href="https://www.amazon.com/dp/B0BWSSZQNG?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -734,7 +772,7 @@
         <div class="card-body">
           <span class="kind">Set</span>
           <h2>Cicy Bell Women&#x27;s 2 Piece Tweed Blazer Short Sets Suit Business Work Outfit</h2>
-          <p class="price">$110.19</p>
+          <p class="note">A matching set for an easy, coordinated outfit. Check the sizing for both pieces and the fabric details on Amazon before ordering.</p>
           <a class="btn" href="https://www.amazon.com/dp/B0CSXVBCZX?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -746,7 +784,7 @@
         <div class="card-body">
           <span class="kind">Coat</span>
           <h2>London Fog Women&#x27;s Double Breasted Peacoat with Scarf</h2>
-          <p class="price">$158.29</p>
+          <p class="note">A layering piece for cooler days. Check the size chart and fabric details on Amazon before ordering, since fit varies by style.</p>
           <a class="btn" href="https://www.amazon.com/dp/B01KCPLSF8?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -758,7 +796,7 @@
         <div class="card-body">
           <span class="kind">Coat</span>
           <h2>Cole Haan Women&#x27;s Belted Wool Coat</h2>
-          <p class="price">$281.48</p>
+          <p class="note">A layering piece for cooler days. Check the size chart and fabric details on Amazon before ordering, since fit varies by style.</p>
           <a class="btn" href="https://www.amazon.com/dp/B07STDYPZK?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -770,7 +808,7 @@
         <div class="card-body">
           <span class="kind">Dress</span>
           <h2>Adrianna Papell Women&#x27;s Petal Sleeve Bead Long Dress</h2>
-          <p class="price">$131.97</p>
+          <p class="note">Picked for an easy, put-together look. Check the size chart, length, and fabric on Amazon to make sure it suits your plans.</p>
           <a class="btn" href="https://www.amazon.com/dp/B0F15BZT8R?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -782,7 +820,7 @@
         <div class="card-body">
           <span class="kind">Dress</span>
           <h2>Adrianna Papell Women&#x27;s Metallic Mesh Draped Gown</h2>
-          <p class="price">$143.99</p>
+          <p class="note">Picked for an easy, put-together look. Check the size chart, length, and fabric on Amazon to make sure it suits your plans.</p>
           <a class="btn" href="https://www.amazon.com/dp/B0BN2M4XYP?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -794,7 +832,7 @@
         <div class="card-body">
           <span class="kind">Dress</span>
           <h2>Adrianna Papell Women&#x27;s Long Tuxedo Dress</h2>
-          <p class="price">$189.00</p>
+          <p class="note">Picked for an easy, put-together look. Check the size chart, length, and fabric on Amazon to make sure it suits your plans.</p>
           <a class="btn" href="https://www.amazon.com/dp/B0F8LFLRVT?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -806,7 +844,7 @@
         <div class="card-body">
           <span class="kind">Dress</span>
           <h2>Dress the Population Women&#x27;s Emery Long Sleeve Stretch Sequin Midi Sheath Ddr147</h2>
-          <p class="price">$131.28</p>
+          <p class="note">Picked for an easy, put-together look. Check the size chart, length, and fabric on Amazon to make sure it suits your plans.</p>
           <a class="btn" href="https://www.amazon.com/dp/B09MGDYHGC?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -818,7 +856,7 @@
         <div class="card-body">
           <span class="kind">Coat</span>
           <h2>Levi&#x27;s Women&#x27;s Maxi Length Double Breasted Wool Blend Coat</h2>
-          <p class="price">$139.94</p>
+          <p class="note">A layering piece for cooler days. Check the size chart and fabric details on Amazon before ordering, since fit varies by style.</p>
           <a class="btn" href="https://www.amazon.com/dp/B0FH34QNYH?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -830,7 +868,7 @@
         <div class="card-body">
           <span class="kind">Dress</span>
           <h2>Eliza J Women&#x27;s Midi Style Floral Organza Sleeveless V Neck Dress</h2>
-          <p class="price">$134.75</p>
+          <p class="note">Picked for an easy, put-together look. Check the size chart, length, and fabric on Amazon to make sure it suits your plans.</p>
           <a class="btn" href="https://www.amazon.com/dp/B09YMZ77Z8?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -842,7 +880,7 @@
         <div class="card-body">
           <span class="kind">Coat</span>
           <h2>Calvin Klein Women&#x27;s Classic Wool Blend Coat</h2>
-          <p class="price">$199.99</p>
+          <p class="note">A layering piece for cooler days. Check the size chart and fabric details on Amazon before ordering, since fit varies by style.</p>
           <a class="btn" href="https://www.amazon.com/dp/B076S2LYRM?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -854,7 +892,7 @@
         <div class="card-body">
           <span class="kind">Dress</span>
           <h2>Eliza J Women&#x27;s Gown Style Metallic Knit Sleeveless Halter Neck Pleated Dress</h2>
-          <p class="price">$110.99</p>
+          <p class="note">Picked for an easy, put-together look. Check the size chart, length, and fabric on Amazon to make sure it suits your plans.</p>
           <a class="btn" href="https://www.amazon.com/dp/B0BVGVYCWK?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -866,7 +904,7 @@
         <div class="card-body">
           <span class="kind">Coat</span>
           <h2>Andrew Marc Women&#x27;s Wool Regine Slim Coat</h2>
-          <p class="price">$210.00</p>
+          <p class="note">A layering piece for cooler days. Check the size chart and fabric details on Amazon before ordering, since fit varies by style.</p>
           <a class="btn" href="https://www.amazon.com/dp/B0BFTHW7HG?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -878,7 +916,7 @@
         <div class="card-body">
           <span class="kind">Coat</span>
           <h2>Calvin Klein Women&#x27;s Classic Wool Blend Coat</h2>
-          <p class="price">$171.59</p>
+          <p class="note">A layering piece for cooler days. Check the size chart and fabric details on Amazon before ordering, since fit varies by style.</p>
           <a class="btn" href="https://www.amazon.com/dp/B07BNLRZKM?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -890,7 +928,7 @@
         <div class="card-body">
           <span class="kind">Jumpsuit</span>
           <h2>Vince Camuto Women&#x27;s Sleeveless Tie Neck Stretch Jumpsuit</h2>
-          <p class="price">$170.35</p>
+          <p class="note">A one-piece outfit that can dress up or down. Check the inseam, sizing, and fabric on Amazon before ordering.</p>
           <a class="btn" href="https://www.amazon.com/dp/B0CQKR3NX5?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -902,7 +940,7 @@
         <div class="card-body">
           <span class="kind">Dress</span>
           <h2>Dress the Population Women&#x27;s Blair Plunging Fit and Flare Midi Dress</h2>
-          <p class="price">$156.79</p>
+          <p class="note">Picked for an easy, put-together look. Check the size chart, length, and fabric on Amazon to make sure it suits your plans.</p>
           <a class="btn" href="https://www.amazon.com/dp/B077Y475PB?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -914,7 +952,7 @@
         <div class="card-body">
           <span class="kind">Coat</span>
           <h2>Calvin Klein Women&#x27;s Full-length Buttoned Wool Coat</h2>
-          <p class="price">$135.77</p>
+          <p class="note">A layering piece for cooler days. Check the size chart and fabric details on Amazon before ordering, since fit varies by style.</p>
           <a class="btn" href="https://www.amazon.com/dp/B0CK54RPMS?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -926,7 +964,7 @@
         <div class="card-body">
           <span class="kind">Dress</span>
           <h2>Adrianna Papell Women&#x27;s Stretch Crepe Long Dress</h2>
-          <p class="price">$199.00</p>
+          <p class="note">Picked for an easy, put-together look. Check the size chart, length, and fabric on Amazon to make sure it suits your plans.</p>
           <a class="btn" href="https://www.amazon.com/dp/B0D6HZ8XPV?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -938,7 +976,7 @@
         <div class="card-body">
           <span class="kind">Dress</span>
           <h2>Calvin Klein Women&#x27;s Sleeveless V-neck High Low Dress</h2>
-          <p class="price">$299.00</p>
+          <p class="note">Picked for an easy, put-together look. Check the size chart, length, and fabric on Amazon to make sure it suits your plans.</p>
           <a class="btn" href="https://www.amazon.com/dp/B0CN4KG4LZ?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -950,7 +988,7 @@
         <div class="card-body">
           <span class="kind">Coat</span>
           <h2>Escalier Women&#x27;s Wool Trench Coat</h2>
-          <p class="price">$135.64</p>
+          <p class="note">A layering piece for cooler days. Check the size chart and fabric details on Amazon before ordering, since fit varies by style.</p>
           <a class="btn" href="https://www.amazon.com/dp/B01LWL2YLE?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -962,7 +1000,7 @@
         <div class="card-body">
           <span class="kind">Dress</span>
           <h2>ANRABESS Women&#x27;s Long Sleeve Turtle Neck Fall Bodycon Mini Sweater Dresses</h2>
-          <p class="price">$42.99</p>
+          <p class="note">Picked for an easy, put-together look. Check the size chart, length, and fabric on Amazon to make sure it suits your plans.</p>
           <a class="btn" href="https://www.amazon.com/dp/B08318YZCK?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -974,7 +1012,7 @@
         <div class="card-body">
           <span class="kind">Dress</span>
           <h2>PRETTYGARDEN Women&#x27;s Long Sleeve Pleated Mini Dress</h2>
-          <p class="price">$49.99</p>
+          <p class="note">Picked for an easy, put-together look. Check the size chart, length, and fabric on Amazon to make sure it suits your plans.</p>
           <a class="btn" href="https://www.amazon.com/dp/B0FFG3FB72?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -986,7 +1024,7 @@
         <div class="card-body">
           <span class="kind">Dress</span>
           <h2>ANRABESS Women&#x27;s Long Sleeve Fall Ribbed Knit Short Sweater Dress</h2>
-          <p class="price">$24.99</p>
+          <p class="note">Picked for an easy, put-together look. Check the size chart, length, and fabric on Amazon to make sure it suits your plans.</p>
           <a class="btn" href="https://www.amazon.com/dp/B0F7WQD97W?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -998,7 +1036,7 @@
         <div class="card-body">
           <span class="kind">Dress</span>
           <h2>PRETTYGARDEN Women&#x27;s A Line Elegant Summer Cocktail Dresses</h2>
-          <p class="price">$39.99</p>
+          <p class="note">Picked for an easy, put-together look. Check the size chart, length, and fabric on Amazon to make sure it suits your plans.</p>
           <a class="btn" href="https://www.amazon.com/dp/B0F4N2ZXKD?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -1010,7 +1048,7 @@
         <div class="card-body">
           <span class="kind">Set</span>
           <h2>ANRABESS Women Two Piece Outfits Crochet Sheer Knit Sweater Top Wide Leg Pants Lounge Matching Sets Sweatsuit Travel Clothes Small Light Khaki</h2>
-          <p class="price">$39.99</p>
+          <p class="note">A matching set for an easy, coordinated outfit. Check the sizing for both pieces and the fabric details on Amazon before ordering.</p>
           <a class="btn" href="https://www.amazon.com/dp/B0CZHBTD8J?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
@@ -1022,15 +1060,28 @@
         <div class="card-body">
           <span class="kind">Dress</span>
           <h2>MEROKEETY Women&#x27;s Ribbed Knit Fall Bodycon Midi Sweater Dress</h2>
-          <p class="price">$35.99</p>
+          <p class="note">Picked for an easy, put-together look. Check the size chart, length, and fabric on Amazon to make sure it suits your plans.</p>
           <a class="btn" href="https://www.amazon.com/dp/B088RJP5Y4?tag=skybusiness0f-20" target="_blank" rel="sponsored nofollow noopener">Shop on Amazon</a>
         </div>
       </article>
     </section>
     <p class="empty" id="find-empty">No finds match that search yet. Try a brand name like Calvin Klein or London Fog.</p>
 
+    <section class="info" id="about">
+      <h2>About Silk and Sense</h2>
+      <p>Silk and Sense is a small fashion page built around one simple idea: when a dress, coat, or jumpsuit in one of my posts catches your eye, you should be able to find it again without digging through old videos. This site is that shelf. Every card here is a piece featured in a Silk and Sense post, kept in one place with a link to where it is sold.</p>
+      <p>How pieces get picked: I look for women's styles that are easy to wear more than once, in colors and cuts that work across seasons, from brands shoppers already know. If a piece would not make sense in a real closet, it does not go on the shelf. Newest finds sit at the top, and the search box helps you find a brand or style fast.</p>
+      <p>One honest note on how this works: the buttons on this page are Amazon affiliate links. If you buy through one, I may earn a small commission at no extra cost to you. That support is what keeps the page going, and it never changes what you pay.</p>
+    </section>
+
+    <section class="info" id="contact">
+      <h2>Contact</h2>
+      <p>Questions about a find, a broken link, or a piece you saw in a post but cannot find here? Message me on Instagram at <a href="https://www.instagram.com/silkandsense" target="_blank" rel="noopener">@silkandsense</a> and I will get back to you there.</p>
+    </section>
+
     <footer>
-      <p>Disclosure: As an Amazon Associate I earn from qualifying purchases. Prices were checked recently and can change. #ad</p>
+      <p>Disclosure: As an Amazon Associate I earn from qualifying purchases. #ad<br>
+      <a href="#about">About</a> &middot; <a href="#contact">Contact</a> &middot; <a href="privacy.html">Privacy</a></p>
     </footer>
   </main>
   <script>
